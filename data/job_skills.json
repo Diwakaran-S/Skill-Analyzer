@@ -1,0 +1,244 @@
+{
+    "Python Developer": {
+        "aliases": [
+            "python developer",
+            "python backend developer",
+            "python engineer",
+            "backend python developer"
+        ],
+        "required_skills": [
+            "Python",
+            "Django",
+            "Flask",
+            "FastAPI",
+            "REST API",
+            "SQL",
+            "PostgreSQL",
+            "Git",
+            "Docker",
+            "AWS",
+            "Linux"
+        ]
+    },
+    "Full Stack Developer": {
+        "aliases": [
+            "full stack developer",
+            "fullstack developer",
+            "full stack engineer",
+            "fullstack engineer"
+        ],
+        "required_skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Node.js",
+            "Express.js",
+            "REST API",
+            "MongoDB",
+            "SQL",
+            "Git",
+            "Docker",
+            "AWS"
+        ]
+    },
+    "Frontend Developer": {
+        "aliases": [
+            "frontend developer",
+            "front end developer",
+            "frontend engineer",
+            "front end engineer",
+            "react developer"
+        ],
+        "required_skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Next.js",
+            "Tailwind CSS",
+            "REST API",
+            "Git"
+        ]
+    },
+    "Backend Developer": {
+        "aliases": [
+            "backend developer",
+            "back end developer",
+            "backend engineer",
+            "back end engineer"
+        ],
+        "required_skills": [
+            "Python",
+            "Java",
+            "Node.js",
+            "Express.js",
+            "REST API",
+            "SQL",
+            "PostgreSQL",
+            "MongoDB",
+            "Git",
+            "Docker",
+            "AWS",
+            "Linux"
+        ]
+    },
+    "Machine Learning Engineer": {
+        "aliases": [
+            "machine learning engineer",
+            "ml engineer",
+            "machine learning developer",
+            "machine learning specialist"
+        ],
+        "required_skills": [
+            "Python",
+            "Machine Learning",
+            "Scikit-learn",
+            "Pandas",
+            "NumPy",
+            "TensorFlow",
+            "PyTorch",
+            "Deep Learning",
+            "NLP",
+            "SQL",
+            "Git",
+            "Docker",
+            "AWS"
+        ]
+    },
+    "Data Scientist": {
+        "aliases": [
+            "data scientist",
+            "data science engineer",
+            "data science specialist"
+        ],
+        "required_skills": [
+            "Python",
+            "Pandas",
+            "NumPy",
+            "Scikit-learn",
+            "Machine Learning",
+            "SQL",
+            "Statistics",
+            "Data Visualization",
+            "Matplotlib",
+            "Power BI",
+            "Tableau",
+            "Git"
+        ]
+    },
+    "Data Analyst": {
+        "aliases": [
+            "data analyst",
+            "business data analyst",
+            "data analytics",
+            "data analysis"
+        ],
+        "required_skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Pandas",
+            "NumPy",
+            "Statistics",
+            "Data Visualization",
+            "Power BI",
+            "Tableau",
+            "Matplotlib"
+        ]
+    },
+    "AI Engineer": {
+        "aliases": [
+            "ai engineer",
+            "artificial intelligence engineer",
+            "ai developer",
+            "artificial intelligence developer"
+        ],
+        "required_skills": [
+            "Python",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "TensorFlow",
+            "PyTorch",
+            "NLP",
+            "LLM",
+            "LangChain",
+            "FAISS",
+            "Vector Database",
+            "REST API",
+            "Git",
+            "Docker",
+            "AWS"
+        ]
+    },
+    "Generative AI Engineer": {
+        "aliases": [
+            "generative ai engineer",
+            "genai engineer",
+            "generative ai developer",
+            "gen ai developer",
+            "llm engineer"
+        ],
+        "required_skills": [
+            "Python",
+            "Generative AI",
+            "LLM",
+            "Prompt Engineering",
+            "LangChain",
+            "RAG",
+            "FAISS",
+            "Vector Database",
+            "Embeddings",
+            "NLP",
+            "OpenAI",
+            "REST API",
+            "Git",
+            "Docker",
+            "AWS"
+        ]
+    },
+    "DevOps Engineer": {
+        "aliases": [
+            "devops engineer",
+            "devops developer",
+            "devops specialist",
+            "cloud devops engineer"
+        ],
+        "required_skills": [
+            "Linux",
+            "Git",
+            "Docker",
+            "Kubernetes",
+            "Jenkins",
+            "CI/CD",
+            "AWS",
+            "Terraform",
+            "Shell Scripting",
+            "Python"
+        ]
+    },
+    "Cloud Engineer": {
+        "aliases": [
+            "cloud engineer",
+            "cloud developer",
+            "cloud architect",
+            "aws cloud engineer"
+        ],
+        "required_skills": [
+            "AWS",
+            "EC2",
+            "S3",
+            "Lambda",
+            "IAM",
+            "VPC",
+            "CloudFormation",
+            "Docker",
+            "Linux",
+            "Python",
+            "Git"
+        ]
+    }
+}
